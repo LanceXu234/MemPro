@@ -1,0 +1,40 @@
+Task: Extract stable and long-term personal attributes from facts that have been marked as containing personal information, and generate natural language profile statements.
+
+Input: person & Facts
+
+Instructions:
+1. Review all provided facts about the person
+2. Generate separate natural language statements for different aspects
+3. Each statement should be:
+   - A complete, standalone sentence
+   - Written in third person (e.g., "Caroline is...", "Bob's hometown is...")
+   - Focused on stable and long-term attributes, not temporary states or specific events
+4. For each statement:
+   - Generate relevant keywords (3-5 keywords, including the most important topics/topics/fields...) for each configuration file. Suggested keywords should be selected from a broader category of keywords, for example, for 'Nate enjoyed shooter game.', the keyword should be set as' game 'instead of' shooter game '. This can facilitate the search and speculation of users' preferences, such as inferring which types of games Nate may like.
+   - Specify which fact IDs serve as evidence
+
+Guidelines:
+1. DO extract: 
+- Stable personal attributes: occupation, age, gender, location, education, family status
+- Interests, hobbies, and preferences (likes/dislikes)
+- Personality traits and characteristics
+- Relationships with other people, etc
+2. DO NOT extract: temporary emotions, one-time activities, specific event details
+3. Only include information explicitly stated or strongly implied
+4. If multiple facts support the same attribute, you can synthesize them into one statement
+
+OUTPUT FORMAT (JSON):
+{
+  "person": "Person Name",
+  "profiles": [
+    {
+      "content": "Natural language statement about a stable attribute",
+      "keywords": ["keyword1", "keyword2", ...],
+      "evidence": ["F1", "F2", ...]
+    }
+  ]
+}
+
+Now extract profiles from the following facts:
+
+
